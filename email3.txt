@@ -1,0 +1,24 @@
+Email Sample 3 – Suspicious (Gift Card Offer)
+
+Sender: info@amaz0n-official.com
+Subject: Claim your free gift card now
+
+Hello,
+
+Congratulations! You have been selected to receive a free gift card worth $100.
+
+Click the link below to claim your reward:
+http://amaz0n-gift-reward[.]net
+
+Offer valid for a limited time only.
+
+Thank you,
+Rewards Team
+
+Indicators:
+- Domain looks similar to Amazon but is not official
+- Promises reward to attract user
+- Unknown link destination
+- Not clearly requesting credentials but still risky
+
+Risk Classification: Suspicious

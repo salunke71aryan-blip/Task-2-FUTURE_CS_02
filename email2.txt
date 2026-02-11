@@ -1,0 +1,26 @@
+Email Sample 2 – Phishing (Amazon Impersonation)
+
+Sender: support@amaz0n-security.com
+Subject: Your Amazon account will be suspended
+
+Dear User,
+
+We noticed suspicious login attempts on your Amazon account.
+
+To protect your account, please confirm your identity immediately by clicking the link below:
+
+http://amazon-account-secure-check[.]com
+
+If you do not verify within 12 hours, your account will be locked permanently.
+
+Thank you,
+Amazon Security Team
+
+Indicators:
+- Fake sender domain (amaz0n uses zero instead of "o")
+- Fear-based and urgent language
+- Suspicious link URL
+- Requests login credentials
+- Generic greeting (Dear User)
+
+Risk Classification: Phishing
